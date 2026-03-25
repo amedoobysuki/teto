@@ -1,0 +1,10 @@
+body {
+  background: #111;
+  color: white;
+  text-align: center;
+}
+
+canvas {
+  background: black;
+  border: 2px solid white;
+}
